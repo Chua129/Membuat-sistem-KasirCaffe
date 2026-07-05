@@ -1,0 +1,221 @@
+/* ==========================================
+   GLOBAL STYLES & PALETTE KAFE
+   ========================================== */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 30px;
+    background-color: #f8f5f2; /* Warna krem hangat khas kafe */
+    color: #3e2723; /* Warna cokelat tua gelap */
+}
+
+h2, h3 {
+    color: #4e342e;
+    margin-top: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ==========================================
+   KOMPONEN TOMBOL (BUTTONS)
+   ========================================== */
+.btn {
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.1s ease;
+    text-align: center;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn-tambah {
+    background-color: #5d4037; /* Cokelat kopi */
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.btn-tambah:hover {
+    background-color: #4e342e;
+}
+
+.btn-edit {
+    background-color: #ffb74d; /* Oranye/Kuning soft */
+    color: #5d4037;
+}
+
+.btn-edit:hover {
+    background-color: #ffa726;
+}
+
+.btn-hapus, .btn-danger {
+    background-color: #e53935; /* Merah soft */
+    color: #ffffff;
+}
+
+.btn-hapus:hover, .btn-danger:hover {
+    background-color: #d32f2f;
+}
+
+.btn-pilih {
+    background-color: #8d6e63; /* Cokelat susu */
+    color: #ffffff;
+}
+
+.btn-pilih:hover {
+    background-color: #795548;
+}
+
+.btn-success {
+    background-color: #2e7d32; /* Hijau daun */
+    color: #ffffff;
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.btn-success:hover {
+    background-color: #1b5e20;
+}
+
+/* ==========================================
+   KOMPONEN TABEL
+   ========================================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #efebe9;
+}
+
+th {
+    background-color: #6d4c41; /* Header cokelat */
+    color: #ffffff;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover td {
+    background-color: #fdfbfb;
+}
+
+/* ==========================================
+   HALAMAN FORM (TAMBAH & EDIT)
+   ========================================== */
+.form-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    max-width: 450px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #5d4037;
+    font-size: 14px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d7ccc8;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #3e2723;
+    background-color: #fafafa;
+    transition: border-color 0.2s;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #8d6e63;
+    background-color: #ffffff;
+}
+
+.btn-link {
+    color: #8d6e63;
+    margin-left: 15px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.btn-link:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================
+   HALAMAN TRANSAKSI / KASIR
+   ========================================== */
+.kasir-container {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    border-spacing: 20px 0;
+    margin-top: 15px;
+}
+
+.panel-menu, .panel-cart {
+    display: table-cell;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    vertical-align: top;
+}
+
+.total-box {
+    background: #efebe9;
+    padding: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: right;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #4e342e;
+    border: 1px solid #d7ccc8;
+}
+
+.nav-link {
+    font-weight: bold;
+    color: #6d4c41;
+}
+
+.nav-link:hover {
+    color: #4e342e;
+}
